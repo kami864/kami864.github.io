@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-label="晶花与星夜">
+  <defs>
+    <linearGradient id="g-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff8fd"/>
+      <stop offset="0.48" stop-color="#ffe0f0"/>
+      <stop offset="1" stop-color="#e5d4ff"/>
+    </linearGradient>
+    <radialGradient id="g-glow" cx="0.32" cy="0.36" r="0.58">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="0.45" stop-color="#ffe7f5" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffd5ec" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g-glow-pink" cx="0.84" cy="0.18" r="0.6">
+      <stop offset="0" stop-color="#ffb7db" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#ffb7db" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="g-petal-a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.4" stop-color="#ffe4f2"/>
+      <stop offset="1" stop-color="#ff9fc9"/>
+    </linearGradient>
+    <linearGradient id="g-petal-b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffaff"/>
+      <stop offset="0.48" stop-color="#e4d7ff"/>
+      <stop offset="1" stop-color="#b59aff"/>
+    </linearGradient>
+    <linearGradient id="g-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff6c7"/>
+      <stop offset="0.6" stop-color="#ffd985"/>
+      <stop offset="1" stop-color="#efa75e"/>
+    </linearGradient>
+    <linearGradient id="g-crystal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#b6a2ff" stop-opacity="0.12"/>
+    </linearGradient>
+    <filter id="g-blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="g-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+  <rect width="900" height="600" fill="url(#g-bg)"/>
+  <rect width="900" height="600" fill="url(#g-glow)"/>
+  <rect width="900" height="600" fill="url(#g-glow-pink)"/>
+  <g fill="#ffffff" opacity="0.7">
+    <circle cx="86" cy="96" r="2.4"/>
+    <circle cx="182" cy="58" r="1.4"/>
+    <circle cx="246" cy="126" r="1.8"/>
+    <circle cx="357" cy="76" r="1.4"/>
+    <circle cx="512" cy="98" r="1.8"/>
+    <circle cx="682" cy="76" r="2.1"/>
+    <circle cx="806" cy="158" r="1.6"/>
+    <circle cx="576" cy="202" r="1.2"/>
+    <circle cx="83" cy="298" r="1.6"/>
+    <circle cx="682" cy="310" r="1.6"/>
+    <circle cx="818" cy="446" r="1.8"/>
+    <circle cx="764" cy="522" r="1.4"/>
+    <circle cx="638" cy="430" r="1.3"/>
+    <circle cx="130" cy="462" r="1.6"/>
+  </g>
+  <g fill="#ffd281" opacity="0.8">
+    <circle cx="128" cy="186" r="2.2"/>
+    <circle cx="464" cy="156" r="1.6"/>
+    <circle cx="613" cy="58" r="1.8"/>
+    <circle cx="766" cy="252" r="2"/>
+    <circle cx="332" cy="480" r="1.6"/>
+  </g>
+  <g transform="translate(730 142)">
+    <circle r="80" fill="#fff1c8" opacity="0.34" filter="url(#g-blur)"/>
+    <path d="M28-68a76 76 0 1 0 44 132 62 62 0 1 1-44-132Z" fill="#fff5d6" opacity="0.86"/>
+  </g>
+  <circle cx="310" cy="320" r="212" fill="#ffffff" opacity="0.28"/>
+  <circle cx="310" cy="320" r="188" fill="none" stroke="#ffffff" stroke-opacity="0.75" stroke-width="1.4"/>
+  <circle cx="310" cy="320" r="224" fill="none" stroke="#ffffff" stroke-opacity="0.34" stroke-width="1"/>
+  <g transform="translate(310 320)">
+    <g opacity="0.92">
+      <g transform="rotate(0)">
+        <path d="M0-36C-43-72-63-141-1-180C61-141 43-72 0-36Z" fill="url(#g-petal-a)" stroke="#ffffff" stroke-opacity="0.8" stroke-width="2"/>
+      </g>
+      <g transform="rotate(45)">
+        <path d="M0-36C-43-72-63-141-1-180C61-141 43-72 0-36Z" fill="url(#g-petal-b)" stroke="#ffffff" stroke-opacity="0.8" stroke-width="2"/>
+      </g>
+      <g transform="rotate(90)">
+        <path d="M0-36C-43-72-63-141-1-180C61-141 43-72 0-36Z" fill="url(#g-petal-a)" stroke="#ffffff" stroke-opacity="0.8" stroke-width="2"/>
+      </g>
+      <g transform="rotate(135)">
+        <path d="M0-36C-43-72-63-141-1-180C61-141 43-72 0-36Z" fill="url(#g-petal-b)" stroke="#ffffff" stroke-opacity="0.8" stroke-width="2"/>
+      </g>
+      <g transform="rotate(180)">
+        <path d="M0-36C-43-72-63-141-1-180C61-141 43-72 0-36Z" fill="url(#g-petal-a)" stroke="#ffffff" stroke-opacity="0.8" stroke-width="2"/>
+      </g>
+      <g transform="rotate(225)">
+        <path d="M0-36C-43-72-63-141-1-180C61-141 43-72 0-36Z" fill="url(#g-petal-b)" stroke="#ffffff" stroke-opacity="0.8" stroke-width="2"/>
+      </g>
+      <g transform="rotate(270)">
+        <path d="M0-36C-43-72-63-141-1-180C61-141 43-72 0-36Z" fill="url(#g-petal-a)" stroke="#ffffff" stroke-opacity="0.8" stroke-width="2"/>
+      </g>
+      <g transform="rotate(315)">
+        <path d="M0-36C-43-72-63-141-1-180C61-141 43-72 0-36Z" fill="url(#g-petal-b)" stroke="#ffffff" stroke-opacity="0.8" stroke-width="2"/>
+      </g>
+    </g>
+    <g fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.2">
+      <circle r="54"/>
+      <circle r="28"/>
+      <path d="M-88 0H-144M88 0H144M0-88V-144M0 88V144M-62-62-102-102M62-62 102-102M-62 62-102 102M62 62 102 102"/>
+    </g>
+    <circle r="21" fill="url(#g-gold)"/>
+    <circle r="13" fill="#fff7da" opacity="0.85"/>
+    <circle r="5" fill="#ffdf9e"/>
+    <circle cx="-4" cy="-5" r="2" fill="#ffffff" opacity="0.9"/>
+  </g>
+  <g fill="url(#g-crystal)" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1">
+    <path d="M112 548 150 462 190 548 151 580Z"/>
+    <path d="M181 548 213 493 246 548 214 574Z"/>
+    <path d="M60 560 96 500 132 560 95 582Z"/>
+  </g>
+  <g fill="#ffbfd9" opacity="0.62">
+    <ellipse cx="635" cy="148" rx="8" ry="4" transform="rotate(-32 635 148)"/>
+    <ellipse cx="722" cy="370" rx="10" ry="5" transform="rotate(24 722 370)"/>
+    <ellipse cx="450" cy="110" rx="7" ry="3.5" transform="rotate(42 450 110)"/>
+    <ellipse cx="588" cy="506" rx="9" ry="4" transform="rotate(-18 588 506)"/>
+    <ellipse cx="803" cy="478" rx="7" ry="3.5" transform="rotate(56 803 478)"/>
+    <ellipse cx="171" cy="354" rx="7" ry="3.5" transform="rotate(18 171 354)"/>
+  </g>
+</svg>
