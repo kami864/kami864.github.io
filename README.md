@@ -31,7 +31,7 @@ assets/elysia-avatar.webp / elysia-card.webp
 assets/garden-cover.svg  花园篇章封面
 assets/tilian-preview.webp 题炼预览图
 assets/og-cover.jpg      社交分享封面
-assets/emblem.svg        站点徽记
+assets/emblem.png        站点徽记
 favicon.ico / apple-touch-icon.png
 ```
 
